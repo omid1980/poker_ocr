@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: poker-ocr
+Version: 0.1.0
+Summary: Real-time poker table reader for scrcpy streams.
+Author: Codex Assistant
+Requires-Python: >=3.11
+Requires-Dist: numpy>=1.26
+Requires-Dist: pillow>=10.0
+Requires-Dist: opencv-python>=4.10
+Requires-Dist: pytesseract>=0.3
+Requires-Dist: mss>=9.0
+Requires-Dist: easyocr>=1.7
+Provides-Extra: dev
+Requires-Dist: black>=24.0; extra == "dev"
+Requires-Dist: mypy>=1.8; extra == "dev"
+Requires-Dist: pytest>=8.0; extra == "dev"

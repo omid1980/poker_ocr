@@ -1,0 +1,11 @@
+numpy>=1.26
+pillow>=10.0
+opencv-python>=4.10
+pytesseract>=0.3
+mss>=9.0
+easyocr>=1.7
+
+[dev]
+black>=24.0
+mypy>=1.8
+pytest>=8.0

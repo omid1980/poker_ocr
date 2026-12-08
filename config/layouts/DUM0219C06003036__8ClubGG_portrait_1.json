@@ -1,0 +1,70 @@
+{
+  "device_id": "DUM0219C06003036",
+  "generated_at": "2025-10-31T01:08:03.390993",
+  "reference_resolution": [
+    472,
+    1024
+  ],
+  "regions": {
+    "seat2_button": {
+      "box": [
+        57,
+        679,
+        26,
+        23
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat3_button": {
+      "box": [
+        71,
+        379,
+        27,
+        32
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat4_button": {
+      "box": [
+        162,
+        213,
+        32,
+        35
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat5_button": {
+      "box": [
+        368,
+        380,
+        31,
+        28
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat6_button": {
+      "box": [
+        385,
+        680,
+        28,
+        25
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat1_button": {
+      "box": [
+        149,
+        768,
+        22,
+        24
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    }
+  }
+}

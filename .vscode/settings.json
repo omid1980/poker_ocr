@@ -1,0 +1,20 @@
+{
+  // مطمئن شو VS Code همین اینترپرتر را می‌گیرد
+  "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+
+  // هر ترمینال داخل VS Code به‌صورت خودکار venv را فعال/قابل‌دسترسی کند
+  "python.terminal.activateEnvironment": true,
+
+  // ترفند مهم: پوشه Scripts venv را به ابتدای PATH همهٔ ترمینال‌های VS Code اضافه کن
+  "terminal.integrated.env.windows": {
+    "PATH": "${workspaceFolder}\\.venv\\Scripts;${env:PATH}"
+  },
+
+  // اگر از pytest استفاده می‌کنی، مسیر صریح بده
+  "python.testing.pytestEnabled": true,
+  "python.testing.pytestPath": "${workspaceFolder}\\.venv\\Scripts\\pytest.exe",
+  "python.testing.pytestArgs": [
+    "tests"
+  ],
+  "git.ignoreLimitWarning": true
+}

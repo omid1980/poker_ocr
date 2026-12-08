@@ -1,0 +1,590 @@
+{
+  "device_id": "DUM0219C06003036",
+  "generated_at": "2025-10-25T04:24:59.044279",
+  "reference_resolution": [
+    959,
+    1968
+  ],
+  "regions": {
+    "seat1_name": {
+      "box": [
+        28,
+        821,
+        97,
+        19
+      ],
+      "kind": "text",
+      "preprocessing": {}
+    },
+    "seat1_stack": {
+      "box": [
+        30,
+        843,
+        96,
+        19
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "community_flop1": {
+      "box": [
+        96,
+        475,
+        20,
+        25
+      ],
+      "kind": "card",
+      "preprocessing": {}
+    },
+    "community_flop2": {
+      "box": [
+        153,
+        477,
+        21,
+        23
+      ],
+      "kind": "card",
+      "preprocessing": {}
+    },
+    "community_flop3": {
+      "box": [
+        209,
+        477,
+        23,
+        24
+      ],
+      "kind": "card",
+      "preprocessing": {}
+    },
+    "seat1_vpip": {
+      "box": [
+        20,
+        795,
+        25,
+        23
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat5_button": {
+      "box": [
+        167,
+        222,
+        27,
+        21
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "community_turn": {
+      "box": [
+        267,
+        475,
+        21,
+        24
+      ],
+      "kind": "card",
+      "preprocessing": {}
+    },
+    "community_river": {
+      "box": [
+        325,
+        476,
+        23,
+        25
+      ],
+      "kind": "card",
+      "preprocessing": {}
+    },
+    "hero_card1": {
+      "box": [
+        31,
+        757,
+        25,
+        24
+      ],
+      "kind": "card",
+      "preprocessing": {}
+    },
+    "hero_card2": {
+      "box": [
+        72,
+        755,
+        21,
+        23
+      ],
+      "kind": "card",
+      "preprocessing": {}
+    },
+    "seat1_live": {
+      "box": [
+        107,
+        759,
+        10,
+        21
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat3_button": {
+      "box": [
+        56,
+        457,
+        28,
+        23
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat4_button": {
+      "box": [
+        80,
+        333,
+        24,
+        20
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat7_bet": {
+      "box": [
+        326,
+        419,
+        50,
+        23
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat6_button": {
+      "box": [
+        366,
+        330,
+        24,
+        25
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat8_bet": {
+      "box": [
+        313,
+        674,
+        57,
+        24
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat2_bet": {
+      "box": [
+        102,
+        675,
+        65,
+        23
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat8_button": {
+      "box": [
+        385,
+        680,
+        30,
+        23
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat2_live": {
+      "box": [
+        62,
+        587,
+        19,
+        21
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat2_name": {
+      "box": [
+        6,
+        637,
+        90,
+        15
+      ],
+      "kind": "text",
+      "preprocessing": {}
+    },
+    "seat2_stack": {
+      "box": [
+        9,
+        654,
+        83,
+        18
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat2_vpip": {
+      "box": [
+        2,
+        615,
+        23,
+        18
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat2_button": {
+      "box": [
+        59,
+        680,
+        24,
+        24
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat3_name": {
+      "box": [
+        8,
+        416,
+        74,
+        14
+      ],
+      "kind": "text",
+      "preprocessing": {}
+    },
+    "seat3_stack": {
+      "box": [
+        10,
+        432,
+        69,
+        16
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat7_button": {
+      "box": [
+        387,
+        455,
+        26,
+        24
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat3_bet": {
+      "box": [
+        96,
+        420,
+        51,
+        21
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat3_live": {
+      "box": [
+        50,
+        372,
+        18,
+        23
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat3_vpip": {
+      "box": [
+        2,
+        397,
+        19,
+        16
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat4_live": {
+      "box": [
+        54,
+        255,
+        16,
+        19
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat5_live": {
+      "box": [
+        244,
+        158,
+        15,
+        18
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat6_live": {
+      "box": [
+        439,
+        257,
+        17,
+        19
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat5_bet": {
+      "box": [
+        216,
+        252,
+        51,
+        24
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat4_stack": {
+      "box": [
+        9,
+        313,
+        72,
+        15
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat4_name": {
+      "box": [
+        7,
+        295,
+        75,
+        17
+      ],
+      "kind": "text",
+      "preprocessing": {}
+    },
+    "seat4_vpip": {
+      "box": [
+        3,
+        278,
+        19,
+        16
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat7_live": {
+      "box": [
+        435,
+        373,
+        16,
+        20
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat5_name": {
+      "box": [
+        201,
+        196,
+        71,
+        14
+      ],
+      "kind": "text",
+      "preprocessing": {}
+    },
+    "seat5_stack": {
+      "box": [
+        201,
+        212,
+        69,
+        14
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat5_vpip": {
+      "box": [
+        196,
+        179,
+        20,
+        14
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat6_name": {
+      "box": [
+        387,
+        295,
+        79,
+        17
+      ],
+      "kind": "text",
+      "preprocessing": {}
+    },
+    "seat6_stack": {
+      "box": [
+        393,
+        313,
+        66,
+        16
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat7_name": {
+      "box": [
+        390,
+        415,
+        71,
+        15
+      ],
+      "kind": "text",
+      "preprocessing": {}
+    },
+    "seat7_stack": {
+      "box": [
+        390,
+        432,
+        72,
+        15
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat6_vpip": {
+      "box": [
+        384,
+        279,
+        20,
+        16
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat6_bet": {
+      "box": [
+        313,
+        317,
+        52,
+        23
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat1_button": {
+      "box": [
+        145,
+        767,
+        22,
+        23
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat1_bet": {
+      "box": [
+        168,
+        767,
+        49,
+        18
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat8_vpip": {
+      "box": [
+        375,
+        618,
+        22,
+        16
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat8_stack": {
+      "box": [
+        380,
+        656,
+        77,
+        16
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat8_name": {
+      "box": [
+        379,
+        636,
+        83,
+        18
+      ],
+      "kind": "text",
+      "preprocessing": {}
+    },
+    "seat8_live": {
+      "box": [
+        431,
+        587,
+        17,
+        23
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat7_vpip": {
+      "box": [
+        387,
+        396,
+        20,
+        18
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "total_pot": {
+      "box": [
+        190,
+        445,
+        99,
+        22
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat4_bet": {
+      "box": [
+        103,
+        322,
+        52,
+        16
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "game_variant": {
+      "box": [
+        129,
+        704,
+        219,
+        44
+      ],
+      "kind": "text",
+      "preprocessing": {}
+    },
+    "hero_action": {
+      "box": [
+        27,
+        864,
+        98,
+        10
+      ],
+      "kind": "text",
+      "preprocessing": {}
+    }
+  }
+}

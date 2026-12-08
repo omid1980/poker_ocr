@@ -1,0 +1,450 @@
+{
+  "device_id": "ce0617161c72c70102",
+  "generated_at": "2025-11-15T01:14:22.398611",
+  "reference_resolution": [
+    496,
+    1024
+  ],
+  "regions": {
+    "seat2_button": {
+      "box": [
+        65,
+        671,
+        22,
+        28
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat4_button": {
+      "box": [
+        86,
+        304,
+        22,
+        25
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat7_button": {
+      "box": [
+        409,
+        436,
+        24,
+        23
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat8_button": {
+      "box": [
+        406,
+        674,
+        28,
+        23
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat1_button": {
+      "box": [
+        154,
+        763,
+        25,
+        26
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat6_button": {
+      "box": [
+        387,
+        306,
+        23,
+        23
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat3_button": {
+      "box": [
+        62,
+        435,
+        25,
+        26
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat5_button": {
+      "box": [
+        178,
+        189,
+        26,
+        24
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "total_pot": {
+      "box": [
+        199,
+        424,
+        100,
+        24
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "flop": {
+      "box": [
+        258,
+        466,
+        12,
+        23
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "turn": {
+      "box": [
+        317,
+        464,
+        12,
+        23
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "river": {
+      "box": [
+        378,
+        464,
+        12,
+        23
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat4_bet": {
+      "box": [
+        111,
+        295,
+        55,
+        15
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat3_bet": {
+      "box": [
+        98,
+        400,
+        63,
+        17
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat7_bet": {
+      "box": [
+        340,
+        401,
+        58,
+        16
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat5_bet": {
+      "box": [
+        212,
+        222,
+        62,
+        20
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat6_bet": {
+      "box": [
+        324,
+        292,
+        60,
+        20
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat2_bet": {
+      "box": [
+        110,
+        671,
+        62,
+        19
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat8_bet": {
+      "box": [
+        320,
+        670,
+        62,
+        20
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat1_bet": {
+      "box": [
+        180,
+        763,
+        58,
+        20
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat8_live": {
+      "box": [
+        474,
+        572,
+        6,
+        26
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat7_live": {
+      "box": [
+        476,
+        344,
+        6,
+        26
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat6_live": {
+      "box": [
+        477,
+        220,
+        6,
+        26
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat5_live": {
+      "box": [
+        272,
+        116,
+        6,
+        26
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat4_live": {
+      "box": [
+        74,
+        220,
+        6,
+        26
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat3_live": {
+      "box": [
+        73,
+        346,
+        6,
+        26
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat7_stack": {
+      "box": [
+        410,
+        410,
+        74,
+        14
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat3_stack": {
+      "box": [
+        9,
+        410,
+        74,
+        14
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat4_stack": {
+      "box": [
+        9,
+        285,
+        74,
+        14
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat5_stack": {
+      "box": [
+        212,
+        178,
+        74,
+        14
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat6_stack": {
+      "box": [
+        412,
+        286,
+        74,
+        14
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat1_stack": {
+      "box": [
+        30,
+        844,
+        100,
+        16
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat2_stack": {
+      "box": [
+        12,
+        646,
+        82,
+        16
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat1_live": {
+      "box": [
+        115,
+        756,
+        8,
+        30
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat1_action": {
+      "box": [
+        30,
+        861,
+        102,
+        11
+      ],
+      "kind": "text",
+      "preprocessing": {}
+    },
+    "seat2_live": {
+      "box": [
+        83,
+        572,
+        8,
+        30
+      ],
+      "kind": "icon",
+      "preprocessing": {}
+    },
+    "seat8_stack": {
+      "box": [
+        402,
+        646,
+        80,
+        15
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    },
+    "seat2_action": {
+      "box": [
+        10,
+        663,
+        86,
+        8
+      ],
+      "kind": "text",
+      "preprocessing": {}
+    },
+    "seat3_action": {
+      "box": [
+        5,
+        426,
+        86,
+        8
+      ],
+      "kind": "text",
+      "preprocessing": {}
+    },
+    "seat7_action": {
+      "box": [
+        406,
+        426,
+        86,
+        8
+      ],
+      "kind": "text",
+      "preprocessing": {}
+    },
+    "seat6_action": {
+      "box": [
+        412,
+        300,
+        84,
+        8
+      ],
+      "kind": "text",
+      "preprocessing": {}
+    },
+    "seat4_action": {
+      "box": [
+        8,
+        301,
+        78,
+        8
+      ],
+      "kind": "text",
+      "preprocessing": {}
+    },
+    "seat8_action": {
+      "box": [
+        398,
+        664,
+        86,
+        8
+      ],
+      "kind": "text",
+      "preprocessing": {}
+    },
+    "seat5_action": {
+      "box": [
+        208,
+        193,
+        86,
+        8
+      ],
+      "kind": "text",
+      "preprocessing": {}
+    }
+  }
+}

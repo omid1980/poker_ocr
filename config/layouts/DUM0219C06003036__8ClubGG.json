@@ -1,0 +1,20 @@
+{
+  "device_id": "DUM0219C06003036",
+  "generated_at": "2025-10-25T04:40:26.626617",
+  "reference_resolution": [
+    959,
+    1968
+  ],
+  "regions": {
+    "seat2_name": {
+      "box": [
+        7,
+        632,
+        94,
+        24
+      ],
+      "kind": "text",
+      "preprocessing": {}
+    }
+  }
+}

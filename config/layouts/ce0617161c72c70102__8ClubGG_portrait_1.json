@@ -1,0 +1,20 @@
+{
+  "device_id": "ce0617161c72c70102",
+  "generated_at": "2025-10-31T10:29:41.810355",
+  "reference_resolution": [
+    496,
+    1024
+  ],
+  "regions": {
+    "total_pot": {
+      "box": [
+        306,
+        471,
+        54,
+        171
+      ],
+      "kind": "numeric",
+      "preprocessing": {}
+    }
+  }
+}
